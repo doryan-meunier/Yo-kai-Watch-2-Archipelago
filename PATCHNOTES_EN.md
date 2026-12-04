@@ -1,3 +1,14 @@
+## Version 3.0.1
+
+- **Two more golden chests** on Mt. Wildwood: "Mt. Wildwood - Chest 02" and "Mt. Wildwood - Chest 03". They were the
+  last two story golden chests that were not checks. Logic expects them after Chapter 2, and they show on the tracker
+  map.
+- Only for games generated with the 3.0.1 APWorld. A game that is already generated (V2 or 3.0.0) does not change: same
+  checks, same tracker. The 3.0.0 game patch and client already play a 3.0.1 game; still take the 3.0.1 launcher to
+  see these two chests in the tracker.
+
+---
+
 # Patch notes: V3 (version 3.0.0, compared with V2)
 
 V3 adds the **postgame**, new goals, many new key items and locks, new kinds of checks and new shuffles. Everything new

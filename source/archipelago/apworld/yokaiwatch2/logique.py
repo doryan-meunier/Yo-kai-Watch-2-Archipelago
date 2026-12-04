@@ -1725,6 +1725,13 @@ def nom_evenement_chapitre(n: int, langue: str) -> str:
 # ---------------------------------------------------------------------------
 # Tables fixes (indépendantes des options) : noms et identifiants
 # ---------------------------------------------------------------------------
+# ap/coffres-mont-sylvestre (3.0.1, archipelago_couverture.md §9.2) : coffres dorés TBox 46 et 48 du Mont Sylvestre
+# (`t102g00`), absents des graines générées avant (V2, 3.0.0) : locations des graines NOUVELLES seulement
+# (`construire_plan(coffres_mont_sylvestre=True)`) ; le tracker reconstruit une graine d'avant avec False (aucun des
+# deux dans la liste `coffres` de son slot_data). Index TBox -> identifiant AP.
+COFFRES_MONT_SYLVESTRE = {46: 59421353, 48: 59421354}
+
+
 def coffres_v1() -> List[dict]:
     return [c for c in donnees().coffres if "exclusion" not in c]
 
@@ -2368,11 +2375,14 @@ def construire_plan(langue: str = "fr", objets_cles_melanges: bool = True, verro
                     tablos_apparition: bool = TABLOS_APPARITION_PAR_DEFAUT,
                     donjon_portails: bool = DP.OPTION_DONJON_PAR_DEFAUT,
                     blasters_terrains: bool = AJ.BLASTERS_TERRAINS_PAR_DEFAUT,
-                    rang_s_objet: bool = True, boss_voie: bool = True) -> Plan:
+                    rang_s_objet: bool = True, boss_voie: bool = True,
+                    coffres_mont_sylvestre: bool = True) -> Plan:
     """Construit le plan d'une graine pour ces options (pur, déterministe). `boss_voie` (ap/boss-voie-mystere) : les
     4 places de boss de la Voie du mystère ont une location « Boss : … » (bit du Médaillium de leur occupant) quand la
     Voie est dans la graine : True pour toute nouvelle graine ; False = graine générée avant (le tracker le lit dans
-    slot_data : aucune de ces locations dans sa liste `amis`). `rangs_reel` : sémantique du verrou
+    slot_data : aucune de ces locations dans sa liste `amis`). `coffres_mont_sylvestre` (ap/coffres-mont-sylvestre) :
+    coffres dorés 46 et 48 du Mont Sylvestre (COFFRES_MONT_SYLVESTRE) : True pour toute nouvelle graine ; False = graine
+    générée avant (le tracker le lit dans slot_data : aucun des deux dans sa liste `coffres`). `rangs_reel` : sémantique du verrou
     « rangs » (sans effet s'il est inactif) : True = mode « rang réel » (toute nouvelle graine), False = ancien mode
     (graine de format <= 19 : le tracker du lanceur le lit dans `slot_data.verrous_actifs`). `places` : Yo-kai
     d'évènement à leur emplacement d'origine (3 invitations et « Capsule favorite » dans le pool, leurs locations) :
@@ -2678,6 +2688,8 @@ def construire_plan(langue: str = "fr", objets_cles_melanges: bool = True, verro
     # Coffres derrière un verrou de montre (Manoir : verrou D) : rang réel D (OBJETS_RANG_D, avec ou sans le verrou
     # « rangs » ; sans objet en mode « rang réel ») et, avec le verrou « rangs », les exemplaires du verrou.
     for c in coffres_v1():
+        if c["index_tbox"] in COFFRES_MONT_SYLVESTRE and not coffres_mont_sylvestre:
+            continue                    # graine d'avant ap/coffres-mont-sylvestre : coffres 46 et 48 absents
         montre = COFFRES_VERROU_DE_MONTRE.get(c["index_tbox"])
         ch = max(c["regle"]["chapitres_termines"], COFFRES_CHAPITRES_MIN.get(c["index_tbox"], 0))
         locations.append(LocationPlan(

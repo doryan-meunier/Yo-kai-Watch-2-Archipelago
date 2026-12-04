@@ -4071,6 +4071,28 @@
     ]
    },
    "exclusion": "apres_jeu"
+  },
+  {
+   "id_ap": 59421353,
+   "index_tbox": 46,
+   "nom_fr": "Mont Sylvestre - Coffre 02",
+   "nom_en": "Mt. Wildwood - Chest 02",
+   "region": "mont_sylvestre",
+   "regle": {
+    "chapitres_termines": 2,
+    "objets": []
+   }
+  },
+  {
+   "id_ap": 59421354,
+   "index_tbox": 48,
+   "nom_fr": "Mont Sylvestre - Coffre 03",
+   "nom_en": "Mt. Wildwood - Chest 03",
+   "region": "mont_sylvestre",
+   "regle": {
+    "chapitres_termines": 2,
+    "objets": []
+   }
   }
  ]
 }

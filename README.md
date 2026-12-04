@@ -10,7 +10,7 @@ déchiffrée. Le mod ne contient aucune donnée du jeu : il se construit chez vo
 
 ## Français
 
-Version actuelle : **3.0.0**. La V3 remplace la V2.
+Version actuelle : **3.0.1**. La V3 remplace la V2.
 
 **Guides d'installation** : [français](docs/INSTALLATION_FR.md) · [English](docs/INSTALLATION_EN.md)
 **Notes de version** : [français](PATCHNOTES_FR.md) · [English](PATCHNOTES_EN.md)
@@ -23,8 +23,8 @@ Un clic sur un lien lance le téléchargement :
 
 | Fichier | Lien |
 |---|---|
-| Lanceur du mod (recommandé, aucun Python à installer, Zakuro compris) | [ykw2ap-exe-3.0.0.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-exe-3.0.0.zip) |
-| Lanceur du mod, variante Python 3.11+ | [ykw2ap-3.0.0.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-3.0.0.zip) |
+| Lanceur du mod (recommandé, aucun Python à installer, Zakuro compris) | [ykw2ap-exe-3.0.1.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-exe-3.0.1.zip) |
+| Lanceur du mod, variante Python 3.11+ | [ykw2ap-3.0.1.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-3.0.1.zip) |
 | APWorld français | [yokaiwatch2.apworld](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/yokaiwatch2.apworld) |
 | APWorld anglais | [yokaiwatch2en.apworld](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/yokaiwatch2en.apworld) |
 | YAML modèle français, réglages par défaut | [Yo-kai Watch 2 - FR.yaml](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/Yo-kai%20Watch%202%20-%20FR.yaml) |
@@ -74,7 +74,7 @@ Le détail est dans les [notes de version](PATCHNOTES_FR.md) et dans les comment
 1. Copiez l'APWorld (`yokaiwatch2.apworld` en français, `yokaiwatch2en.apworld` en anglais) dans le dossier
    `custom_worlds` d'Archipelago, à la place de celui de la V2.
 2. Prenez un YAML modèle (réglages par défaut, ou « tout activé »), choisissez l'objectif, générez la partie.
-3. Décompressez le lanceur (`ykw2ap-exe-3.0.0.zip`), lancez `Lanceur Yo-kai Watch 2 Archipelago.exe`, choisissez votre
+3. Décompressez le lanceur (`ykw2ap-exe-3.0.1.zip`), lancez `Lanceur Yo-kai Watch 2 Archipelago.exe`, choisissez votre
    ROM, saisissez la connexion Archipelago, puis « Jouer ». Avec Zakuro, la première partie commence par une
    préparation du jeu pour le PC (quelques minutes, environ 4 sur un PC récent) ; le jeu préparé est gardé, les
    lancements suivants démarrent directement.
@@ -122,7 +122,7 @@ Tout est expliqué pas à pas dans le [guide d'installation](docs/INSTALLATION_F
 | `PATCHNOTES_FR.md`, `PATCHNOTES_EN.md` | tout ce qui change par rapport à la V2 |
 | `source/` | le code source du lanceur, du client et des APWorlds (voir « Transparence ») |
 | `LICENSE` | licence MIT |
-| `lanceur/` | le lanceur : `ykw2ap-exe-3.0.0.zip` (sans Python, recommandé, avec Zakuro), `ykw2ap-3.0.0.zip` (nécessite Python 3.11+) et `maj.json` (lu par la mise à jour automatique) |
+| `lanceur/` | le lanceur : `ykw2ap-exe-3.0.1.zip` (sans Python, recommandé, avec Zakuro), `ykw2ap-3.0.1.zip` (nécessite Python 3.11+) et `maj.json` (lu par la mise à jour automatique) |
 
 ### Transparence : usage de l'IA, contenu, code source
 
@@ -138,7 +138,7 @@ Tout est expliqué pas à pas dans le [guide d'installation](docs/INSTALLATION_F
   remet exactement comme avant), active la liaison GDB de l'émulateur seulement avec votre accord (pour dialoguer
   avec le jeu), se connecte au serveur Archipelago que vous indiquez, et vérifie sur ce dépôt s'il existe une mise à
   jour du lanceur.
-- **Code source** : le dossier [`source/`](source/) contient exactement les fichiers du lanceur `ykw2ap-3.0.0.zip`
+- **Code source** : le dossier [`source/`](source/) contient exactement les fichiers du lanceur `ykw2ap-3.0.1.zip`
   (lanceur, client, APWorlds, installation), plus les modifications apportées à Zakuro (`source/zakuro/patches/`).
   Seul le code source du patch du jeu n'est pas publié, parce qu'il est tiré du code du jeu lui-même ; le patch
   est distribué sous forme de différences (`.bps`) contrôlées pour ne contenir aucun octet du jeu.
@@ -158,7 +158,7 @@ Projet développé par **Doteos**.
 
 ## English
 
-Current version: **3.0.0**. V3 replaces V2.
+Current version: **3.0.1**. V3 replaces V2.
 
 **Setup guides**: [English](docs/INSTALLATION_EN.md) · [Français](docs/INSTALLATION_FR.md)
 **Patch notes**: [English](PATCHNOTES_EN.md) · [Français](PATCHNOTES_FR.md)
@@ -171,8 +171,8 @@ One click on a link starts the download:
 
 | File | Link |
 |---|---|
-| Mod launcher (recommended, no Python to install, Zakuro included) | [ykw2ap-exe-3.0.0.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-exe-3.0.0.zip) |
-| Mod launcher, Python 3.11+ variant | [ykw2ap-3.0.0.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-3.0.0.zip) |
+| Mod launcher (recommended, no Python to install, Zakuro included) | [ykw2ap-exe-3.0.1.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-exe-3.0.1.zip) |
+| Mod launcher, Python 3.11+ variant | [ykw2ap-3.0.1.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-3.0.1.zip) |
 | English APWorld | [yokaiwatch2en.apworld](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/yokaiwatch2en.apworld) |
 | French APWorld | [yokaiwatch2.apworld](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/yokaiwatch2.apworld) |
 | English template YAML, default settings | [Yo-kai Watch 2 (English) - EN.yaml](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/Yo-kai%20Watch%202%20%28English%29%20-%20EN.yaml) |
@@ -218,7 +218,7 @@ Details are in the [patch notes](PATCHNOTES_EN.md) and in the YAML comments.
 1. Copy the APWorld (`yokaiwatch2en.apworld` for English names, `yokaiwatch2.apworld` for French names) into
    Archipelago's `custom_worlds` folder, replacing the V2 one.
 2. Take a template YAML (default settings, or "everything on"), pick the goal, generate the game.
-3. Unzip the launcher (`ykw2ap-exe-3.0.0.zip`), run `Lanceur Yo-kai Watch 2 Archipelago.exe`, pick your ROM, enter the
+3. Unzip the launcher (`ykw2ap-exe-3.0.1.zip`), run `Lanceur Yo-kai Watch 2 Archipelago.exe`, pick your ROM, enter the
    Archipelago connection, then "Play". With Zakuro, the first game starts with preparing the game for PC (a few
    minutes, about 4 on a recent PC); the prepared game is kept, later launches start directly.
 4. Start a **new** game: it links by itself.
@@ -263,7 +263,7 @@ Everything is explained step by step in the [setup guide](docs/INSTALLATION_EN.m
 | `PATCHNOTES_EN.md`, `PATCHNOTES_FR.md` | everything that changes from V2 |
 | `source/` | source code of the launcher, client and APWorlds (see "Disclosure") |
 | `LICENSE` | MIT licence |
-| `lanceur/` | the launcher: `ykw2ap-exe-3.0.0.zip` (no Python, recommended, with Zakuro), `ykw2ap-3.0.0.zip` (needs Python 3.11+) and `maj.json` (read by the automatic update) |
+| `lanceur/` | the launcher: `ykw2ap-exe-3.0.1.zip` (no Python, recommended, with Zakuro), `ykw2ap-3.0.1.zip` (needs Python 3.11+) and `maj.json` (read by the automatic update) |
 
 ### Disclosure: AI use, contents, source code
 
@@ -278,7 +278,7 @@ Everything is explained step by step in the [setup guide](docs/INSTALLATION_EN.m
 - **On your machine**, the launcher: installs the patch into the emulator's mods folder ("Uninstall" restores it
   exactly), enables the emulator's GDB stub only with your consent (to talk to the game), connects to the Archipelago
   server you enter, and checks this repository for launcher updates.
-- **Source code**: the [`source/`](source/) folder holds exactly the files of the `ykw2ap-3.0.0.zip` launcher
+- **Source code**: the [`source/`](source/) folder holds exactly the files of the `ykw2ap-3.0.1.zip` launcher
   (launcher, client, APWorlds, installation), plus the changes made to Zakuro (`source/zakuro/patches/`). Only the
   source of the game patch is not published, because it is derived from the game's own code; the patch is
   distributed as differences (`.bps`) checked to contain no byte of the game.

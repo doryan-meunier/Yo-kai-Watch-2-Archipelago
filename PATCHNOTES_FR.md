@@ -1,3 +1,14 @@
+## Version 3.0.1
+
+- **Deux coffres dorés de plus** au Mont Sylvestre : « Mont Sylvestre - Coffre 02 » et « Mont Sylvestre - Coffre 03 ».
+  C'étaient les deux derniers coffres dorés de l'histoire qui n'étaient pas des checks. La logique les attend
+  après le chapitre 2, et ils apparaissent sur la carte du suivi.
+- Seulement pour les parties générées avec l'APWorld 3.0.1. Une partie déjà générée (V2 ou 3.0.0) ne change pas :
+  mêmes checks, même suivi. Le jeu et le client de la 3.0.0 jouent déjà une partie 3.0.1 ; prenez quand même le
+  lanceur 3.0.1 pour voir ces deux coffres dans le suivi.
+
+---
+
 # Notes de version : V3 (version 3.0.0, par rapport à la V2)
 
 La V3 ajoute l'**après-jeu**, de nouveaux objectifs, beaucoup de nouveaux objets-clés et verrous, de nouveaux types de

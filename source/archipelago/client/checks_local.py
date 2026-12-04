@@ -46,6 +46,7 @@ FORMAT_CHECKS = 1
 ID_AMI_ARMEES = 59420881
 ID_BOSS_ESPECES = (59423031, 59423041)      # V3, lot 10 : places de boss d'après-jeu sans marqueur (check par espèce)
 ID_BOSS_VOIE = (59423042, 59423045)         # ap/boss-voie-mystere : places de boss de la Voie du mystère
+IDS_COFFRES_MONT_SYLVESTRE = (59421353, 59421354)   # ap/coffres-mont-sylvestre : coffres dorés 46 et 48
 ID_TRIPTYK = 59423053                       # V3, lot 22 : terrain 3 de Ψ Blasters (graine générée depuis le lot 22)
 ID_N045 = (59423797, 59423799)              # V3, lot 22 : articles de la boutique N045 (Château de Sawayama)
 # V3, lot 22-bis : « Ami : Jiganyan » / « Ami : Komak » (terrains 11 / 12 de Ψ Blasters) et articles de la boutique
@@ -231,6 +232,10 @@ def options_de_slot_data(sd: dict | None) -> dict:
         "boss_voie": any(isinstance(e, dict) and isinstance(e.get("location"), int)
                          and ID_BOSS_VOIE[0] <= e["location"] <= ID_BOSS_VOIE[1] for e in sd.get("amis") or [])
         if isinstance(sd.get("amis"), list) else False,
+        # ap/coffres-mont-sylvestre (3.0.1) : coffres dorés 46 et 48 du Mont Sylvestre : reconnus à leurs identifiants
+        # dans la liste `coffres` de la graine ; une graine d'avant (V2, 3.0.0) n'en a aucun
+        "coffres_mont_sylvestre": any((e.get("location") if isinstance(e, dict) else e) in IDS_COFFRES_MONT_SYLVESTRE
+                                      for e in sd.get("coffres") or []) if isinstance(sd.get("coffres"), list) else False,
         # V3, lot C1 : distributeurs de soda (clé absente d'une graine sans l'option : aucun)
         "distributeurs": "tous" if sd.get("distributeurs_mode") == "tous" else "aucun",
         # V3, lot L1 : légendaires mélangés entre eux ([[sceau, légendaire donné], …] ; clé absente : aucun mélange)
@@ -336,6 +341,8 @@ def _options_recentes(L, options: dict) -> dict:
         # sémantique du verrou « rangs » de CETTE graine (slot_data format 20 : entrée « rangs_reel » = rang réel de la
         # montre donné par l'objet ; graine antérieure : rang AP exigé en plus du rang réel du jeu)
         out["rangs_reel"] = L.CLE_RANG_REEL in options.get("verrous_actifs", [])
+    if hasattr(L, "COFFRES_MONT_SYLVESTRE"):                   # ap/coffres-mont-sylvestre (graine d'avant : faux)
+        out["coffres_mont_sylvestre"] = bool(options.get("coffres_mont_sylvestre", False))
     if hasattr(L, "CLE_RANG_S"):
         # ap/rang-s-objet : rang S = 5e « Rang de montre » (entrée « rangs_s ») ; graine d'avant : rang S par la requête 28
         out["rang_s_objet"] = L.CLE_RANG_S in options.get("verrous_actifs", [])

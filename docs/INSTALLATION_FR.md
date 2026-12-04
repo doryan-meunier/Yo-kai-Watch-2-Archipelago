@@ -20,7 +20,7 @@ English version: [INSTALLATION_EN.md](INSTALLATION_EN.md)
 | **Votre ROM** déchiffrée de Yo-kai Watch 2 européen (`.3ds`, `.cci` ou `.cxi`) | à faire avec GodMode9 depuis votre propre cartouche. Version d'origine, sans mise à jour intégrée ni modification. Une ROM « chiffrée » est refusée |
 | **L'APWorld de la V3** | [yokaiwatch2.apworld](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/yokaiwatch2.apworld) (noms français) ou [yokaiwatch2en.apworld](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/yokaiwatch2en.apworld) (noms anglais) |
 | **Un YAML** | [Yo-kai Watch 2 - FR.yaml](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/Yo-kai%20Watch%202%20-%20FR.yaml) (réglages par défaut) ou [Yo-kai Watch 2 - FR (tout activé).yaml](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/Yo-kai%20Watch%202%20-%20FR%20%28tout%20activ%C3%A9%29.yaml) ; en anglais : [Yo-kai Watch 2 (English) - EN.yaml](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/Yo-kai%20Watch%202%20%28English%29%20-%20EN.yaml) ou [Yo-kai Watch 2 (English) - EN (everything on).yaml](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/Yo-kai%20Watch%202%20%28English%29%20-%20EN%20%28everything%20on%29.yaml) (clic droit, « Enregistrer le lien sous... ») |
-| **Le lanceur du mod** | [ykw2ap-exe-3.0.0.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-exe-3.0.0.zip) (recommandé, aucun Python à installer, Zakuro compris : un clic télécharge le fichier). Variante : [ykw2ap-3.0.0.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-3.0.0.zip), qui demande Python 3.11 ou plus |
+| **Le lanceur du mod** | [ykw2ap-exe-3.0.1.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-exe-3.0.1.zip) (recommandé, aucun Python à installer, Zakuro compris : un clic télécharge le fichier). Variante : [ykw2ap-3.0.1.zip](https://github.com/doryan-meunier/Yo-kai-Watch-2-Archipelago/raw/main/lanceur/ykw2ap-3.0.1.zip), qui demande Python 3.11 ou plus |
 
 Les deux versions de l'APWorld (français et anglais) peuvent jouer dans la **même** partie multiworld. Le lanceur et
 le jeu modifié sont les mêmes dans les deux cas.
@@ -73,7 +73,7 @@ le jeu modifié sont les mêmes dans les deux cas.
 
 ## 4. Installer et lancer le lanceur
 
-1. Décompressez `ykw2ap-exe-3.0.0.zip` où vous voulez (par exemple dans Documents). Vous pouvez remplacer le
+1. Décompressez `ykw2ap-exe-3.0.1.zip` où vous voulez (par exemple dans Documents). Vous pouvez remplacer le
    dossier de la V2 : vos réglages, journaux et sauvegardes de Zakuro sont ailleurs (`%APPDATA%\ykw2-ap`).
 2. Double-cliquez sur **`Lanceur Yo-kai Watch 2 Archipelago.exe`**. Gardez le dossier `_internal` (et le dossier
    `zakuro`) **à côté** de l'exe (ne déplacez pas l'exe seul ; pour un raccourci : clic droit sur l'exe, « Créer un
@@ -84,7 +84,7 @@ le jeu modifié sont les mêmes dans les deux cas.
    utilisez la variante `.pyw` ci-dessous.
 
 **Variante Python (`.pyw`)** : installez Python 3.11 ou plus (avec Tcl/Tk, inclus par défaut), décompressez
-`ykw2ap-3.0.0.zip`, puis double-cliquez sur `Lanceur Yo-kai Watch 2 Archipelago.pyw`. Le fonctionnement est
+`ykw2ap-3.0.1.zip`, puis double-cliquez sur `Lanceur Yo-kai Watch 2 Archipelago.pyw`. Le fonctionnement est
 identique, sauf pour les mises à jour (voir plus bas).
 
 ### Mettre à jour le lanceur

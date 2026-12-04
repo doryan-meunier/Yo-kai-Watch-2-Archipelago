@@ -1,11 +1,11 @@
 {
- "version": "3.0.0",
- "build": 202611071643,
- "commit": "ed1be690",
- "date": "2026-11-07T17:46:09",
+ "version": "3.0.1",
+ "build": 202612041339,
+ "commit": "ff51eb18",
+ "date": "2026-12-04T14:41:55",
  "verification": {
   "fichiers": 145,
-  "octets_analyses": 6066017,
+  "octets_analyses": 6071300,
   "fenetre": 32,
   "patchs": [
    {
